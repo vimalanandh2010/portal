@@ -1,0 +1,18 @@
+[2026-02-02T12:55:10.474Z] 📤 Starting upload: test-resume.pdf, size: 1024, mimetype: application/pdf
+[2026-02-02T12:55:10.484Z] 📡 Sending to Supabase: resumes/1770036910483_test_resume.pdf as application/pdf
+[2026-02-02T12:55:10.724Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770036910483_test_resume.pdf
+[2026-02-02T13:26:38.493Z] 📤 Starting upload: vimalanandh.pdf, size: 67299, mimetype: application/pdf
+[2026-02-02T13:26:38.496Z] 📡 Sending to Supabase: resumes/1770038798495_vimalanandh.pdf as application/pdf
+[2026-02-02T13:26:39.466Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770038798495_vimalanandh.pdf
+[2026-02-02T17:13:09.149Z] 📤 Starting upload: test-resume.pdf, size: 1024, mimetype: application/pdf
+[2026-02-02T17:13:09.167Z] 📡 Sending to Supabase: resumes/1770052389167_test_resume.pdf as application/pdf
+[2026-02-02T17:13:09.620Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770052389167_test_resume.pdf
+[2026-02-02T17:13:25.695Z] 📤 Starting upload: test-resume.pdf, size: 1024, mimetype: application/pdf
+[2026-02-02T17:13:25.697Z] 📡 Sending to Supabase: resumes/1770052405697_test_resume.pdf as application/pdf
+[2026-02-02T17:13:26.206Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770052405697_test_resume.pdf
+[2026-02-02T17:14:15.833Z] 📤 Starting upload: test-resume.pdf, size: 1024, mimetype: application/pdf
+[2026-02-02T17:14:15.835Z] 📡 Sending to Supabase: resumes/1770052455835_test_resume.pdf as application/pdf
+[2026-02-02T17:14:16.280Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770052455835_test_resume.pdf
+[2026-02-02T17:15:57.979Z] 📤 Starting upload: test-resume.pdf, size: 1024, mimetype: application/pdf
+[2026-02-02T17:15:57.981Z] 📡 Sending to Supabase: resumes/1770052557980_test_resume.pdf as application/pdf
+[2026-02-02T17:15:58.882Z] ✅ Supabase Success: https://plotwhhhwglhzmvumbxz.supabase.co/storage/v1/object/public/uploads/resumes/1770052557980_test_resume.pdf

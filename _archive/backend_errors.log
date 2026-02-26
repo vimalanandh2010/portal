@@ -1,0 +1,66 @@
+
+[2026-02-10T18:05:10.537Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "100232395444835389255" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "100232395444835389255" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
+
+[2026-02-10T18:07:15.158Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "100232395444835389255" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "100232395444835389255" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
+
+[2026-02-10T18:11:12.186Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "101347314792293115568" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "101347314792293115568" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
+
+[2026-02-10T19:09:04.931Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
+
+[2026-02-10T19:09:19.927Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
+
+[2026-02-10T19:10:26.144Z] Google Auth Error: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+Stack: MongoServerError: E11000 duplicate key error collection: jobportal.users index: googleId_1 dup key: { googleId: "114946521917621341278" }
+    at InsertOneOperation.handleOk (D:\job portal\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async executeOperation (D:\job portal\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (D:\job portal\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (D:\job portal\backend\node_modules\mongoose\lib\model.js:398:16)
+    at async model.save (D:\job portal\backend\node_modules\mongoose\lib\model.js:609:5)
+    at async D:\job portal\backend\routes\authRoutes.js:445:13
